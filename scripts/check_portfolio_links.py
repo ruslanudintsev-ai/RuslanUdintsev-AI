@@ -24,6 +24,12 @@ PUBLIC_OWNER_REPOS = {
     "ios-cellular-nginx-http2-fix",
     "dqn-beginner-rainbow-trading",
     "opalubka",
+    "hostkv",
+    "crashflow",
+    "gpu-doctor",
+    "agentproof",
+    "freeai-guard",
+    "ruslan-ai-lab",
 }
 
 

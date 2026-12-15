@@ -1,101 +1,54 @@
-# Ruslan Udintsev / Руслан Удинцев
+# Ruslan Udintsev
 
-**AI Agent Operator · AI-assisted Development Coordination · Product QA**
+**Open-source developer · AI infrastructure · Agentic engineering**
 
-**100% remote only** · Open to suitable paid roles and scoped projects
+I build and investigate practical tools for local AI inference, reliable task execution and AI-assisted software delivery. My focus is reproducible experiments, useful open-source contributions and engineering claims backed by evidence.
 
-I turn a product goal into a **testable AI-assisted development workflow**: clear tasks for Codex/Gemini and other coding agents, GitHub PRs, CI checks and a human decision about release readiness.
+Open to international collaboration and suitable paid, fully remote opportunities.
 
-**[Try a runnable demo in 5 minutes](docs/TRY_IT.md)** · **[Public evidence in 60 seconds](docs/EVIDENCE_INDEX.md)** · [Русская версия](README.ru.md) · [11 case studies](CASE_STUDIES.md) · [Recruiter brief](HIRE_ME.md)
+[Русская версия](README.ru.md) · [Public evidence](docs/EVIDENCE_INDEX.md) · [14 case studies](CASE_STUDIES.md) · [Contact / role fit](HIRE_ME.md)
 
-### Four ways to verify the work
+## Featured projects
 
-| Work sample | Practical role and evidence |
-| --- | --- |
-| **[Offline PR/CI evidence gate](docs/TRY_IT.md)** | Public Python example with invented inputs, two distinct decisions and 13 unit tests; [run it yourself](docs/TRY_IT.md) without tokens or private access. |\n| **[KursoPilot](https://kursopilot.ru/)** | Product goals, AI-agent coordination and QA for an education catalogue. First limited release **reported** on 28 Oct 2026; [scope and verification limits](CASE_STUDIES.md#case-10--kursopilot-agent-assisted-public-release-of-a-course-catalogue). |
-| **[iPhone / Nginx incident](https://github.com/ruslanudintsev-ai/ios-cellular-nginx-http2-fix)** | Real-device investigation and verification after an HTTP/2 configuration change; root cause remains unproven. |
-| **[Codex + Grok + Cursor via GitHub](docs/CASE_MULTI_AGENT_GITHUB.md)** | Coordinated task boundaries, PR review, exact-commit CI and human release gates; two diagrams, no claim of fully autonomous agent chat. |
-
-**What I personally do:** scope tasks, coordinate agents, run practical checks, review results and make product/acceptance decisions. **AI-assisted implementation is credited to the tools;** I do not claim independent senior Python/backend expertise.
-
-[Independent builder/reviewer QA practice](docs/INDEPENDENT_AGENT_REVIEW.md) · [Source and limitations of the offline demo](examples/pr-evidence-gate/README.md). The demo is synthetic and **never authorizes a real release**.
-
-[Skills by evidence](SKILLS.md) · [How I work](AGENT_OPERATIONS.md) · [Full project map](ECOSYSTEM.md) · [Русская страница для работодателей](HIRE_ME.ru.md)
-
----
-
-## My work at a glance
-
-| Portfolio | Agent operations | Public proof |
+| Project | What it does | Evidence / maturity |
 | --- | --- | --- |
-| Maintained products, experiments, private work and archives; newly restored repositories are under review | Parallel Codex workstreams, scoped tasks, PR/CI review and release gates | [iPhone/Nginx field report](https://github.com/ruslanudintsev-ai/ios-cellular-nginx-http2-fix) · [OpenAI Codex product feedback](https://github.com/openai/codex/issues/40142#issuecomment-6492738160) |
+| [HostKV](https://github.com/ruslanudintsev-ai/hostkv) | Experimental host-RAM KV-cache staging for llama.cpp | [Alpha release](https://github.com/ruslanudintsev-ai/hostkv/releases/tag/v0.1.0-alpha); **1.95× faster 8K prefill** versus direct mapped RAM in a paired RTX 3060 Laptop test. No decode speedup claim. |
+| [CrashFlow](https://github.com/ruslanudintsev-ai/crashflow) | Crash-safe, single-host DAG task engine using Python and SQLite WAL | [Alpha release](https://github.com/ruslanudintsev-ai/crashflow/releases/tag/v0.1.0-alpha); real-process recovery demo and 296 tests documented at release. |
+| [GPU Doctor](https://github.com/ruslanudintsev-ai/gpu-doctor) | Diagnose slow local LLM inference, GPU offload and VRAM bottlenecks with NVIDIA and Ollama | Experimental CLI with context-size benchmarking and [passing CI](https://github.com/ruslanudintsev-ai/gpu-doctor/actions/runs/49474316828); broader hardware validation remains open. |
+| [AgentProof](https://github.com/ruslanudintsev-ai/agentproof) | Independent verification of agent work from task to production | Early-stage scaffold, not a finished verification product. |
+| [FreeAI Guard](https://github.com/ruslanudintsev-ai/freeai-guard) | Strict zero-budget AI API access without silent paid fallback | Early-stage scaffold, not a verified billing guarantee. |
+| [Ruslan AI Lab](https://github.com/ruslanudintsev-ai/ruslan-ai-lab) | Browser-based engineering experiments and practical local tools | [Published lab](https://ruslanudintsev-ai.github.io/ruslan-ai-lab/); source and deployment evidence in its README. |
 
-*A prior reviewed inventory covered 26 repositories; the connected account now lists 36, including restored research repositories that are not yet individually verified (29 October 2026). Repository count is not proof of launched products, personally written code, or business results.*
+## Open-source contributions & research
 
-## Skill system: what I can actually do
+- **MiniMax / MFlashKV:** [read-only host-memory prototype and transport benchmark](https://github.com/MiniMax-AI/MFlashKV/issues/3#issuecomment-7612048025); [RTX 3060 validation of the maintainer's implementation](https://github.com/MiniMax-AI/MFlashKV/pull/30#issuecomment-7688106202). The [upstream PR #30](https://github.com/MiniMax-AI/MFlashKV/pull/30) is open; testing and discussion do not imply merge or accepted co-authorship.
+- **Future AGI / Omega:** [PR #176](https://github.com/future-agi/omega/pull/176), fixing shell argument handling for Windows paths with spaces. Open PR; focused regression passed, full verification still has failures reproduced on the baseline.
+- **llama.cpp ecosystem:** [HostKV experimental patch and reproduction instructions](https://github.com/ruslanudintsev-ai/hostkv). Not an upstream-approved implementation.
 
-| Hands-on operational skills | AI-assisted delivery experience | Still learning |
-| :---: | :---: | :---: |
-| **15** | **9** | **6** |
+## Engineering evidence
 
-**Strongest focus:** agent task design, multi-agent coordination, GitHub PR/CI oversight, product quality and release decisions. **Agent-assisted experience:** LLM APIs, structured model outputs, Telegram bots, backend and deployment tooling. **Not yet claiming independent expertise:** Python backend engineering, RAG, LangChain, LangGraph, ATS integration or ML engineering.
-
-[**Browse all 30 skills with levels, scope and evidence →**](SKILLS.md) · [По-русски](SKILLS.ru.md)
-
-## Selected cases
-
-| Case | Problem I helped solve | Evidence and limits |
+| Experiment | Reported result | Boundary |
 | --- | --- | --- |
-| **Multi-agent Laravel operations** | Split one web product into DATA / DESIGN Codex workstreams with task boundaries and CI checks | Internal project workflows; no claim of unrestricted native agent-to-agent chat |
-| **GitHub-mediated Codex / Grok / Cursor coordination** | Keep AI-agent work scoped across PR comments, CI and human release gates | [Sanitized case and two diagrams](docs/CASE_MULTI_AGENT_GITHUB.md); private evidence and no claim of direct AI chat |
-| **Production incident** | Safari/iPhone mobile-network HTTPS rendering issue, investigated with scoped Nginx experiments | [Public technical case study](https://github.com/ruslanudintsev-ai/ios-cellular-nginx-http2-fix); root cause remains uncertain |
-| **Django catalogue recovery** | Coordinate reproducible regeneration and QA for a large static-route catalogue | **217,184** rendered test routes and **216,076** sitemap URLs in a *recovery artifact*, **not** proof of deployment/indexation |
-| **AI Telegram product** | Design strict AI-call validation, fake-mode testing, cost and privacy safeguards | End-to-end acceptance in **fake mode**; no claim of paid music launch |
-| **KursoPilot — AI-operated web product** | Coordinated catalogue, editorial content, source quality gates, CI and first public release | 28 Oct 2026: operator reports 10 indexable-eligible URLs / 29 noindex, smoke 16/16; indexing and independent live check unverified · [Case 10](CASE_STUDIES.md#case-10--kursopilot-agent-assisted-public-release-of-a-course-catalogue) |
-| **Research integrity** | Preserve negative evidence and stop AI/ML experiments without sufficient signal | Paused LLM trading research; [public educational DQN experiments](https://github.com/ruslanudintsev-ai/dqn-beginner-rainbow-trading) |
-| **Historical content automation** | Operated earlier pet-food websites with owner-reported automated content filling | Historical 2024 publications; original pipeline source/coverage not independently verified |
+| HostKV prefill | 15.156 s → 7.781 s for an uncached 8K prompt; matching sampled token IDs and logit vectors | One RTX 3060 Laptop GPU, Qwen3.5-4B Q4_K_M, pinned llama.cpp revision; comparison against direct mapped RAM. |
+| CrashFlow chaos run | 10,004 tasks, 16 worker processes, 206 hard kills, 13 audit checks passed; 2,000 expected simulator effects, zero duplicates | Recorded Windows/Python 3.12 experiment. Not arbitrary exactly-once external delivery; receiver guarantees required. |
+| GPU Doctor | Public CLI and successful CI for context-size tuning | Recommendations are heuristics; example output is not an independent hardware benchmark. |
 
-[**Read all 11 detailed cases →**](CASE_STUDIES.md)
+More details, reproduction commands and limitations are linked in [the evidence index](docs/EVIDENCE_INDEX.md) and the repositories above.
 
-## My operating model
+## How I work
 
-```mermaid
-flowchart LR
-    U["Goal & constraints"] --> P["Agent-ready task brief"]
-    P --> A["Specialized AI agents"]
-    A --> G["Draft PR + CI evidence"]
-    G --> Q["Independent review when appropriate"]
-    Q --> D{"Owner accepts the evidence?"}
-    D -->|No: revise| P
-    D -->|Explicit yes| R["Scoped release / handoff"]
-```
+I define problems and acceptance criteria, coordinate AI coding agents, investigate failures, evaluate test evidence and make release decisions. Substantial implementation is AI-assisted; I do not claim sole manual authorship or independent senior-level expertise. I am developing my own Python, C/C++, CUDA, profiling and code-review skills.
 
-I prefer measurable acceptance criteria, separate worktrees for independent agents, a documented source of truth, and visible failure reports. **A generated change, a passing test, a merged PR and a production release are different states.**
+- Reproducible benchmarks, explicit baselines and negative results.
+- Scoped GitHub issues and PRs, exact-commit CI and human acceptance.
+- Small useful releases, documented limitations and no unsupported production claims.
 
-[**See the agent coordination playbook →**](AGENT_OPERATIONS.md)
+## Explore more
 
-## Ecosystem of projects
+[5-minute runnable QA demo](docs/TRY_IT.md) · [Skills and evidence](SKILLS.md) / [Навыки](SKILLS.ru.md) · [Agent operations](AGENT_OPERATIONS.md) · [Project ecosystem](ECOSYSTEM.md) · [Historical case studies](CASE_STUDIES.md)
 
-I oversee work spanning **insurance and finance information sites, education-course discovery, SEO/content systems, Telegram AI experiments, game companion tools, and AI/ML research**. Projects vary in maturity, and I label pilots, production systems and paused experiments separately.
+I welcome reproducible bug reports, independent benchmark runs, technical review and contributions through public GitHub issues and pull requests.
 
-[**Explore the ecosystem →**](ECOSYSTEM.md)
+[Work with me](HIRE_ME.md) · [Русская страница для работодателей](HIRE_ME.ru.md) · [Evidence & privacy policy](EVIDENCE_AND_PRIVACY.md)
 
-## Tools I use vs. what I'm learning
-
-**Use in real workflows:** ChatGPT, Codex, Gemini, GitHub Issues/PRs, GitHub Actions, QA reports, browser testing, SEO diagnostics and product documentation.
-
-**Hands-on exposure through projects:** Laravel, Django, Astro/TypeScript, Nginx, Docker, Cloudflare, API-based products.
-
-**Actively developing:** independent Python implementation, code review/debugging, API integration and systematic evaluation of agent reliability.
-
-I do not equate using AI to generate code with independently mastering every part of that code.
-
-## Let's collaborate
-
-I can help scope and operate an AI-assisted development workflow: split a backlog into clear agent tasks, review execution evidence, identify blockers and prepare a release-readiness report.
-
-**Work with me:** [Scope, role fit and evidence for hiring](HIRE_ME.md) · [Portfolio repository](https://github.com/ruslanudintsev-ai/RuslanUdintsev-AI)
-
-[Evidence & privacy policy](EVIDENCE_AND_PRIVACY.md) · [Русская версия портфолио](README.ru.md)
-
-*Public technical artifacts are linked directly; sensitive production information and private source code are not disclosed.*
+*Status snapshot: 15 December 2026. Project maturity and upstream PR status may change; follow the linked sources. Figures are documented experimental results, not live adoption or business metrics.*
