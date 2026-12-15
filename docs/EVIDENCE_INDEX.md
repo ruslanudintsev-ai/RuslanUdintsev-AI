@@ -6,6 +6,18 @@ I coordinate **AI-assisted development** as a product owner/operator: scoping ta
 
 This index separates **public evidence**, **operator-reported results**, and **private evidence**. A public webpage by itself does not prove traffic, conversions or personally written code.
 
+## Current open-source work — 15 December 2026
+
+| Project / contribution | Inspectable evidence | Scope and limitations |
+| --- | --- | --- |
+| HostKV | [Alpha release](https://github.com/ruslanudintsev-ai/hostkv/releases/tag/v0.1.0-alpha) · [Case 12](../CASE_STUDIES.md#case-12--hostkv-accessible-local-inference-research) | 1.95× prefill speedup over direct mapped RAM in one clean-build 8K paired test; no decode claim. |
+| CrashFlow | [Alpha release](https://github.com/ruslanudintsev-ai/crashflow/releases/tag/v0.1.0-alpha) · [Case 13](../CASE_STUDIES.md#case-13--crashflow-recovering-from-killed-worker-processes) | Recorded chaos test with 206 worker kills; duplicate-free simulator effects only under receiver guarantees. |
+| GPU Doctor | [CLI source](https://github.com/ruslanudintsev-ai/gpu-doctor) · [CI](https://github.com/ruslanudintsev-ai/gpu-doctor/actions/runs/49474316828) · [Case 14](../CASE_STUDIES.md#case-14--gpu-doctor-diagnosing-local-inference-bottlenecks) | Experimental NVIDIA/Ollama diagnostics; broad hardware validation not established. |
+| MFlashKV | [Prototype report](https://github.com/MiniMax-AI/MFlashKV/issues/3#issuecomment-7612048025) · [Validation comment](https://github.com/MiniMax-AI/MFlashKV/pull/30#issuecomment-7688106202) | Public transport research and validation, PR open, no inference acceleration or accepted co-authorship claim. |
+| Omega | [PR #176](https://github.com/future-agi/omega/pull/176) | Windows path-handling fix, focused regression passed, PR open; full verification not green. |
+
+## Earlier evidence — October 2026 snapshot
+
 | Example | What a recruiter can inspect now | What remains unverified |
 | --- | --- | --- |
 | **KursoPilot: course discovery site** | [Public website](https://kursopilot.ru/) · [bounded Case 10](../CASE_STUDIES.md#case-10--kursopilot-agent-assisted-public-release-of-a-course-catalogue) | Operator-reported 28 Oct 2026 release: 10 URLs eligible for indexing, 29 noindex, 16/16 smoke checks. The report was recorded in a private repo; independent HTTP, search indexing, traffic and revenue are not established here. |
@@ -41,4 +53,4 @@ No access to production or private credentials is presumed. A green CI check is 
 
 **Work preference:** only 100% remote opportunities with clear scope. See [the recruiter brief](../HIRE_ME.md) for a more detailed description.
 
-*Snapshot: 29 October 2026. Individual project conditions and evidence may evolve; check their latest public documents before relying on historical figures.*
+*Historical evidence snapshot: 29 October 2026; current open-source section: 15 December 2026. Individual project conditions and evidence may evolve; check their latest public documents before relying on historical figures.*

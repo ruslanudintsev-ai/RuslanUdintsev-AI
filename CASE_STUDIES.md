@@ -2,7 +2,7 @@
 
 [Profile](README.md) · [Русский профиль](README.ru.md) · [Ecosystem](ECOSYSTEM.md) · [Agent workflow](AGENT_OPERATIONS.md)
 
-> **How to read this page:** I coordinate AI-assisted projects as the owner/operator. Coding agents authored substantial portions of implementation. Each case states my role, the checked outcome and the evidence boundary. Private repository references below are **not public links**. Descriptions are sanitized for a public portfolio. Snapshot: 29 October 2026.
+> **How to read this page:** I coordinate AI-assisted projects as the owner/operator. Coding agents authored substantial portions of implementation. Each case states my role, the checked outcome and the evidence boundary. Private repository references below are **not public links**. Descriptions are sanitized for a public portfolio. Historical cases 01–11: 29 October 2026. Cases 12–14: 15 December 2026.
 
 ## Case 01 — Operating two Codex agents on one Laravel product
 
@@ -204,3 +204,48 @@ Want a practical test? A suitable interview exercise is a **read-only audit of a
 **Evidence.** Owner-visible screenshot and private GitHub PR/CI records; private code, links, screenshots and infrastructure are deliberately not reproduced in this public portfolio.
 
 **Limit.** AI agents authored major code changes; this is a coordination/QA example, not proof of self-written backend engineering, public deployment, financial benefit or zero-human operation.
+
+
+## Case 12 — HostKV: accessible local inference research
+
+**Project / category:** [HostKV](https://github.com/ruslanudintsev-ai/hostkv), experimental llama.cpp KV-cache staging.
+ 
+**Snapshot date:** 2026-12-15. **Project status:** experimental, public alpha release.
+
+**Problem:** Limited GPU memory can make attention-cache access through system RAM expensive during prompt processing.
+
+**My role and agent workflow:** I coordinate the research, set constraints for AI-assisted implementation, prioritize reproducible comparisons and review benchmark evidence. The patch is AI-assisted; no sole manual authorship is claimed.
+
+**Verification / observed result:** The [public release](https://github.com/ruslanudintsev-ai/hostkv/releases/tag/v0.1.0-alpha) records a clean-build serial pair for an uncached 8,192-token prompt on an RTX 3060 Laptop GPU (6 GiB), Qwen3.5-4B Q4_K_M and WSL2/CUDA 13.5: direct mapped RAM 15.156 s, staged RAM 7.781 s (1.95×). The pair matched 16 sampled token IDs and full finite logit vectors at those positions. Commands, model revision and scope are in the README.
+
+**Upstream research:** [MFlashKV #3 prototype report](https://github.com/MiniMax-AI/MFlashKV/issues/3#issuecomment-7612048025) and [independent hardware validation of the maintainer's PR #30](https://github.com/MiniMax-AI/MFlashKV/pull/30#issuecomment-7688106202). These are transport experiments, not evidence of model-inference acceleration. PR #30 remains open at this snapshot.
+
+**Limitations:** Single GPU and model, serial instrumented experiment, no decode speedup claim. Not an upstream-approved patch, no claim of novel technique or general compatibility.
+
+## Case 13 — CrashFlow: recovering from killed worker processes
+
+**Project / category:** [CrashFlow](https://github.com/ruslanudintsev-ai/crashflow), single-host Python/SQLite DAG execution.
+
+**Snapshot date:** 2026-12-15. **Project status:** experimental, public alpha release.
+
+**Problem:** A worker crash must not silently lose pending work, allow stale writes or duplicate effects when the receiver supports idempotency.
+
+**My role and agent workflow:** I set the reliability challenge and review the resulting agent-authored implementation, tests and documentation. The project includes reproducible chaos testing and an explicit limitations document.
+
+**Verification / observed result:** The README documents a Windows/Python 3.12 chaos run: 10,004 tasks, 16 worker processes, 206 hard kills, 48 injected database locks and 13 passed audit checks. 10,000 tasks succeeded; four deliberately hung tasks failed by timeout. The cooperating external simulator applied 2,000 expected effects, with no duplicates or omissions. The [alpha release](https://github.com/ruslanudintsev-ai/crashflow/releases/tag/v0.1.0-alpha) records 296 tests and includes a real-process recovery demonstration.
+
+**Limitations:** These are recorded test results, not a fresh independent reproduction or evidence of production adoption. SQLite coordination is single-host; external delivery is at-least-once plus fencing, and duplicate-free effects depend on receiver guarantees.
+
+## Case 14 — GPU Doctor: diagnosing local inference bottlenecks
+
+**Project / category:** [GPU Doctor](https://github.com/ruslanudintsev-ai/gpu-doctor), diagnostic CLI for NVIDIA and Ollama.
+
+**Snapshot date:** 2026-12-15. **Project status:** experimental implementation.
+
+**Problem:** Low token throughput can have multiple causes, including partial CPU offload, insufficient VRAM, context length and other GPU workloads.
+
+**My role and agent workflow:** I prioritized the user problem and defined a narrow initial scope; AI-assisted development produced the CLI and tests. The intent is practical diagnosis, not another generic GPU monitor.
+
+**Verification / observed result:** Public README and source describe nvidia-smi, Ollama runtime inspection, KV-cache estimates and token-throughput benchmarking. [CI on commit 9de7502](https://github.com/ruslanudintsev-ai/gpu-doctor/actions/runs/49474316828) succeeded for context-size tuning.
+
+**Limitations:** NVIDIA/Ollama scope, approximate memory estimates and heuristic recommendations. Example outputs and CI are not evidence of broad real-hardware coverage or guaranteed speed improvements.

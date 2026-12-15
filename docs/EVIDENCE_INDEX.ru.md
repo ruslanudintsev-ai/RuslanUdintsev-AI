@@ -6,6 +6,18 @@
 
 Ниже отдельно показаны **публичные доказательства**, **результаты по отчётам операторов** и **закрытые материалы**. Сам факт доступности сайта не подтверждает трафик, доход или владение всеми технологиями.
 
+## Текущие open-source работы — 15 декабря 2026
+
+| Проект / вклад | Проверяемые материалы | Ограничения |
+| --- | --- | --- |
+| HostKV | [Alpha-релиз](https://github.com/ruslanudintsev-ai/hostkv/releases/tag/v0.1.0-alpha) · [Кейс 12](../CASE_STUDIES.md#case-12--hostkv-accessible-local-inference-research) | Prefill 8K в 1,95 раза быстрее прямого чтения mapped RAM в одной паре чистой сборки; ускорение decode не заявляется. |
+| CrashFlow | [Alpha-релиз](https://github.com/ruslanudintsev-ai/crashflow/releases/tag/v0.1.0-alpha) · [Кейс 13](../CASE_STUDIES.md#case-13--crashflow-recovering-from-killed-worker-processes) | Зафиксированный chaos-тест с 206 завершениями процессов; отсутствие дублей в симуляторе при гарантиях принимающей стороны. |
+| GPU Doctor | [Исходники CLI](https://github.com/ruslanudintsev-ai/gpu-doctor) · [CI](https://github.com/ruslanudintsev-ai/gpu-doctor/actions/runs/49474316828) · [Кейс 14](../CASE_STUDIES.md#case-14--gpu-doctor-diagnosing-local-inference-bottlenecks) | Экспериментальная диагностика NVIDIA/Ollama, широкая проверка оборудования не подтверждена. |
+| MFlashKV | [Отчёт о прототипе](https://github.com/MiniMax-AI/MFlashKV/issues/3#issuecomment-7612048025) · [Комментарий с проверкой](https://github.com/MiniMax-AI/MFlashKV/pull/30#issuecomment-7688106202) | Исследование транспорта и проверка, PR открыт; не доказательство ускорения инференса или принятого соавторства. |
+| Omega | [PR #176](https://github.com/future-agi/omega/pull/176) | Исправление путей Windows, целевая регрессия прошла, PR открыт; полный verify не зелёный. |
+
+## Ранние доказательства — срез октября 2026
+
 | Пример | Что можно посмотреть | Что пока не доказано |
 | --- | --- | --- |
 | **KursoPilot — каталог онлайн-курсов** | [Открытый сайт](https://kursopilot.ru/) · [Кейс 10](../CASE_STUDIES.md#case-10--kursopilot-agent-assisted-public-release-of-a-course-catalogue) | По отчёту релиза от 28.10.2026: 10 URL разрешены к индексации, 29 noindex, smoke 16/16. Отчёт в закрытом репозитории; независимая проверка HTTP, реальная индексация, трафик и выручка здесь не подтверждены. |
@@ -41,4 +53,4 @@
 
 **Формат работы — только 100% удалённый.** Более подробно: [страница для работодателей](../HIRE_ME.ru.md).
 
-*Срез на 29.10.2026. Результаты проектов могут меняться — актуальность фактов нужно проверять перед откликом.*
+*Исторический срез на 29.10.2026; актуальный раздел open source — 15.12.2026. Результаты проектов могут меняться — актуальность фактов нужно проверять перед откликом.*
