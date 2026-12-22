@@ -1,12 +1,24 @@
 # Ruslan Udintsev
 
-**Open-source developer · AI infrastructure · Agentic engineering**
+**Independent AI researcher · Open-source developer · AI infrastructure**
 
-I build and investigate practical tools for local AI inference, reliable task execution and AI-assisted software delivery. My focus is reproducible experiments, useful open-source contributions and engineering claims backed by evidence.
+I investigate biologically grounded artificial nervous systems and build practical tools for local AI inference, reliable task execution and AI-assisted software delivery. My focus is reproducible experiments, useful open-source contributions and engineering claims backed by evidence.
 
 Open to international collaboration and suitable paid, fully remote opportunities.
 
 [Русская версия](README.ru.md) · [Public evidence](docs/EVIDENCE_INDEX.md) · [14 case studies](CASE_STUDIES.md) · [Contact / role fit](HIRE_ME.md)
+
+## Current research — Digital Seed 🌱
+
+[Digital Seed](https://github.com/ruslanudintsev-ai/digital-seed) is an open research project investigating how an initially untrained artificial nervous system might acquire memory, adaptation and representations through experience, without pretrained models.
+
+- Experiments on spiking neurons, local plasticity, associative memory and interference.
+- Biology-first research: human neuronal electrophysiology and ion-channel kinetics using open experimental data.
+- Reproducible protocols, explicit controls and documented negative results.
+
+[Research repository](https://github.com/ruslanudintsev-ai/digital-seed) · [Research archive and roadmap (PR #10)](https://github.com/ruslanudintsev-ai/digital-seed/pull/10)
+
+This is exploratory research: biological validity, general learning and intelligence have not been established.
 
 ## Featured projects
 
@@ -51,4 +63,4 @@ I welcome reproducible bug reports, independent benchmark runs, technical review
 
 [Work with me](HIRE_ME.md) · [Русская страница для работодателей](HIRE_ME.ru.md) · [Evidence & privacy policy](EVIDENCE_AND_PRIVACY.md)
 
-*Status snapshot: 15 December 2026. Project maturity and upstream PR status may change; follow the linked sources. Figures are documented experimental results, not live adoption or business metrics.*
+*Profile updated 23 December 2026; earlier engineering results retained. Project maturity and upstream PR status may change; follow the linked sources. Figures are documented experimental results, not live adoption or business metrics.*
